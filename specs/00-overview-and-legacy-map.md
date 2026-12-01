@@ -71,6 +71,13 @@ Acceptance names and raw records:
 `dev-build-check.json`. The numbered folder and launcher remain installed at
 `~/Library/Application Support/Arbol/builds/arbol-codex-driver/1/` and
 `~/.local/bin/arbol-codex-driver`.
+Those places were retired on 1 December 2026 (ARC-5.12, ARC-5.14, ARC-D97):
+Arbol writes the gated launcher to `~/.arbol/bin/arbol-codex-driver` and keeps
+installed Builds in `~/.arbol/builds/`. The standalone Codex Driver installs
+into `~/.arbol/tools/arbol-codex-driver/<build>/` with its command
+`~/.arbol/bin/arbol-codex-driver-standalone`, instead of
+`~/.local/lib/sylvan-stack/arbol-codex-driver/` and
+`~/Applications/Arbol Codex Driver/bin/`. Nothing is linked from `~/.local/bin`.
 
 ## Requirements
 
