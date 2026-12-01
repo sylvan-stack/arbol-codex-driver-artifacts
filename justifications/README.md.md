@@ -29,13 +29,19 @@ Origins: CDX-1.6, CDX-1.8, BLD-0.5 · Intention i-ab0ad6df · 2026-11-23
 
 ## Arbol Codex Driver > Historical numbered Build workflow
 
-Reason: Document current identity and qualified maintenance source behavior while retaining native boundaries and explicitly dated historical workflows
+Reason: Name the ~/.arbol places of the standalone helper and the gated launcher
 
-Origins: DRV-0.17, DRV-1.28, DRV-6.18, DRV-6.21, CDX-1.17 · Intention i-8892b944 · 2026-11-15
+Origins: OG-14, OG-15 · Intention i-ad9e465d · 2026-12-01
 
 ## Arbol Codex Driver > Identity source and qualification (15 November 2026)
 
 Reason: Disable the historical login probe and document the native Codex remedy and gate scope.
 
 Origins: CDX-1.2, CDX-1.6, CDX-1.7, OG-5 · Intention i-0cfb4a40 · 2026-11-21
+
+## Arbol Codex Driver > Installed places
+
+Reason: Name the ~/.arbol places of the standalone helper and the gated launcher
+
+Origins: OG-14, OG-15 · Intention i-ad9e465d · 2026-12-01
 
