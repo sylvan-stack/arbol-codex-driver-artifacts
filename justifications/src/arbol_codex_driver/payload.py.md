@@ -155,9 +155,9 @@ Origins: CDX-0.3, DRV-0.8, DRV-0.15 · Intention i-4cb0c94a · 2026-11-27
 
 ## _installed_registry
 
-Reason: Resolve and verify the committed Codex Driver and provider packages
+Reason: Find the installed registry and stable Builds in ~/.arbol/builds
 
-Origins: DRV-6.22 · Intention i-39939e11 · 2026-11-23
+Origins: OG-14 · Intention i-c0370c81 · 2026-12-01
 
 ## _owner_home
 
@@ -167,9 +167,9 @@ Origins: DRV-6.22 · Intention i-39939e11 · 2026-11-23
 
 ## _payload_root
 
-Reason: Resolve and verify the committed Codex Driver and provider packages
+Reason: Find the installed registry and stable Builds in ~/.arbol/builds
 
-Origins: DRV-6.22 · Intention i-39939e11 · 2026-11-23
+Origins: OG-14 · Intention i-c0370c81 · 2026-12-01
 
 ## _registered_payload
 
