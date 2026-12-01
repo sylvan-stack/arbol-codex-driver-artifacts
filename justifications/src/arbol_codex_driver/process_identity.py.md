@@ -5,9 +5,9 @@ role: authored
 
 ## <before Identity>
 
-Reason: Implement the accepted Darwin kernel-microsecond admission identity adapter without changing historical owners
+Reason: Drop the machine-session mention from the authority recheck comment
 
-Origins: DRV-6.21, DRV-6.18 · Intention i-878b0b1b · 2026-11-14
+Origins: DRV-6.26 · Intention i-af6212bc · 2026-12-01
 
 ## BsdInfo
 
@@ -29,9 +29,9 @@ Origins: DRV-6.21, DRV-6.18 · Intention i-878b0b1b · 2026-11-14
 
 ## boot_uuid
 
-Reason: Implement the accepted Darwin kernel-microsecond admission identity adapter without changing historical owners
+Removed: Drop the machine-session mention from the authority recheck comment
 
-Origins: DRV-6.21, DRV-6.18 · Intention i-878b0b1b · 2026-11-14
+Removed by Intention i-af6212bc · 2026-12-01
 
 ## canonical_start
 
@@ -59,9 +59,9 @@ Origins: DRV-6.21, DRV-6.18 · Intention i-878b0b1b · 2026-11-14
 
 ## matches
 
-Reason: Implement the accepted Darwin kernel-microsecond admission identity adapter without changing historical owners
+Reason: Drop the machine-session mention from the authority recheck comment
 
-Origins: DRV-6.21, DRV-6.18 · Intention i-878b0b1b · 2026-11-14
+Origins: DRV-6.26 · Intention i-af6212bc · 2026-12-01
 
 ## process_identity
 

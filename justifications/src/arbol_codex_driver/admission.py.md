@@ -5,9 +5,9 @@ role: authored
 
 ## <before _read>
 
-Reason: Spawn Codex async helper with joined one-use admission and bounded cleanup
+Reason: Drop the machine-session mention from the authority recheck comment
 
-Origins: DRV-5.8, DRV-6.18, DRV-6.21, CDX-1.17 · Intention i-beb26f03 · 2026-11-15
+Origins: DRV-6.26 · Intention i-af6212bc · 2026-12-01
 
 ## Frames
 
@@ -77,15 +77,15 @@ Origins: DRV-6.21, DRV-6.18, CDX-1.17 · Intention i-ce8e1912 · 2026-11-14
 
 ## Registry.control
 
-Reason: Retain independent admission through helper work and durable terminal or unresolved custody disposition
+Reason: Drop the machine-session mention from the authority recheck comment
 
-Origins: DRV-6.21, DRV-6.18, DRV-6.20 · Intention i-851cc0c7 · 2026-11-14
+Origins: DRV-6.26 · Intention i-af6212bc · 2026-12-01
 
 ## Registry.custody_loss
 
-Reason: Implement exact normal main/helper child handshake and independent admitted writer lease
+Reason: Drop the machine-session mention from the authority recheck comment
 
-Origins: DRV-6.21, DRV-6.18, CDX-1.17 · Intention i-ce8e1912 · 2026-11-14
+Origins: DRV-6.26 · Intention i-af6212bc · 2026-12-01
 
 ## Registry.handoff_path
 
@@ -149,15 +149,15 @@ Origins: DRV-6.21, DRV-6.18, DRV-6.20 · Intention i-851cc0c7 · 2026-11-14
 
 ## _check_parent
 
-Reason: Implement exact normal main/helper child handshake and independent admitted writer lease
+Reason: Drop the machine-session mention from the authority recheck comment
 
-Origins: DRV-6.21, DRV-6.18, CDX-1.17 · Intention i-ce8e1912 · 2026-11-14
+Origins: DRV-6.26 · Intention i-af6212bc · 2026-12-01
 
 ## _context
 
-Reason: Implement exact normal main/helper child handshake and independent admitted writer lease
+Reason: Drop the machine-session mention from the authority recheck comment
 
-Origins: DRV-6.21, DRV-6.18, CDX-1.17 · Intention i-ce8e1912 · 2026-11-14
+Origins: DRV-6.26 · Intention i-af6212bc · 2026-12-01
 
 ## _handoff
 
@@ -173,9 +173,9 @@ Origins: DRV-6.21, DRV-6.18, CDX-1.17 · Intention i-ce8e1912 · 2026-11-14
 
 ## _own_writer
 
-Reason: Implement exact normal main/helper child handshake and independent admitted writer lease
+Reason: Drop the machine-session mention from the authority recheck comment
 
-Origins: DRV-6.21, DRV-6.18, CDX-1.17 · Intention i-ce8e1912 · 2026-11-14
+Origins: DRV-6.26 · Intention i-af6212bc · 2026-12-01
 
 ## _pending
 
@@ -203,9 +203,9 @@ Origins: DRV-6.21, DRV-6.18, CDX-1.17 · Intention i-ce8e1912 · 2026-11-14
 
 ## _writer
 
-Reason: Implement exact normal main/helper child handshake and independent admitted writer lease
+Reason: Drop the machine-session mention from the authority recheck comment
 
-Origins: DRV-6.21, DRV-6.18, CDX-1.17 · Intention i-ce8e1912 · 2026-11-14
+Origins: DRV-6.26 · Intention i-af6212bc · 2026-12-01
 
 ## admit
 
@@ -215,9 +215,9 @@ Origins: DRV-6.21, DRV-6.18, CDX-1.17 · Intention i-ce8e1912 · 2026-11-14
 
 ## Session._check
 
-Reason: Provide a preregistered independent helper handoff API without changing retained runners
+Reason: Drop the machine-session mention from the authority recheck comment
 
-Origins: DRV-6.21, DRV-6.18 · Intention i-5d845334 · 2026-11-14
+Origins: DRV-6.26 · Intention i-af6212bc · 2026-12-01
 
 ## Session.spawn_helper
 

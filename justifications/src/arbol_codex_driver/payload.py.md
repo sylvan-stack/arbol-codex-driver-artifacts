@@ -143,9 +143,9 @@ Origins: DRV-6.22 · Intention i-39939e11 · 2026-11-23
 
 ## verify_authority
 
-Reason: Resolve and verify the committed Codex Driver and provider packages
+Reason: Drop the machine-session mention from the authority recheck comment
 
-Origins: DRV-6.22 · Intention i-39939e11 · 2026-11-23
+Origins: DRV-6.26 · Intention i-af6212bc · 2026-12-01
 
 ## bootstrap_entry
 
