@@ -101,9 +101,9 @@ Origins: DRV-0.17, DRV-6.18, DRV-6.21, CDX-1.17 · Intention i-762178e8 · 2026-
 
 ## <before registry_identity>
 
-Reason: Verify the explicit registry gate and scoped qualification tuple without issuing authority or admitting execution
+Reason: The Codex Driver must compare its gate and registration group with a list of three, or its new Build refuses the cohort the retirement installs.
 
-Origins: DRV-0.17, DRV-6.18, DRV-6.21, CDX-1.17 · Intention i-762178e8 · 2026-11-14
+Origins: DRV-7.1 · Intention i-c7992773 · 2026-12-03
 
 ## Authority
 
